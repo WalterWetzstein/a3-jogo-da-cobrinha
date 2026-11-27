@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#00adcb">
+<meta name="description" content="Jogue a cobrinha no navegador. Projeto A3 de Algoritmo de Programação da UNICURITIBA.">
+<title>Jogo da Cobrinha · A3</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="engine.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<main>
+<header><div><p class="eyebrow">UNICURITIBA · PROJETO A3</p><h1>Jogo da Cobrinha<span>.</span></h1></div><a href="https://github.com/WalterWetzstein/a3-jogo-da-cobrinha" target="_blank" rel="noopener">Ver código</a></header>
+<div class="toolbar"><div class="scores"><div>Pontos <strong id="score">0</strong></div><div>Recorde <strong id="best">0</strong></div></div><div class="actions"><button id="pause" disabled>Pausar</button><button id="restart">Reiniciar</button></div></div>
+<div class="board" id="board">
+<canvas id="game" width="1280" height="720" role="img" aria-label="Tabuleiro do jogo da cobrinha"></canvas>
+<div class="overlay" id="overlay"><div><p class="eyebrow" id="tagline">UM CLÁSSICO, NO NAVEGADOR</p><h2 id="message">Vamos jogar?</h2><p id="description">Pegue a comida vermelha e evite o próprio corpo.<br>Nas bordas, você aparece do outro lado.</p><button class="primary" id="start">Começar jogo</button></div></div>
+</div>
+<p id="status" class="sr-only" role="status" aria-live="polite">Jogo pronto para começar.</p>
+<div class="below"><p><b>W A S D</b> ou <b>setas</b> para mover · <b>Espaço</b> para pausar<br>No celular, use os botões abaixo ou deslize no tabuleiro.</p><div class="dpad" aria-label="Controles de direção"><button data-direction="up" class="up" aria-label="Mover para cima">Cima</button><button data-direction="left" class="left" aria-label="Mover para esquerda">Esquerda</button><button data-direction="down" class="down" aria-label="Mover para baixo">Baixo</button><button data-direction="right" class="right" aria-label="Mover para direita">Direita</button></div></div>
+<footer><p>Walter Matias Wetzstein · Fabio Hiago Ribeiro</p><p>Algoritmo de Programação · Professor Allan Ferrari</p></footer>
+</main>
+</body>
+</html>
